@@ -1,0 +1,5 @@
+dist/
+/offline/
+/tests/mobile.png
+*.zip
+node_modules/
